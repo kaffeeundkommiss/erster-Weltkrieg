@@ -1,4 +1,4 @@
-{ "basis": "https://kaffeeundkommiss.github.io/erster-Weltkrieg/", "ordner": "vorschau", "site_name": "Erster Weltkrieg",
+{ "basis": "https://kaffeeundkommiss.github.io/erster-Weltkrieg/", "ordner": "vorschau", "site_name": "Kaffee und Kommiss",
   "seiten": [
     { "datei": "index.html", "bild": "karte", "kicker": "Westfront · 1916–1918", "titel": "Jagdgeschwader Richthofen", "unter": "Animierte Karte vom Weg der Jagdstaffeln 4, 6, 10 und 11 bis zur Auflösung im November 1918." },
     { "datei": "personen.html", "bild": "personen", "kicker": "Personen", "titel": "Flieger des Jagdgeschwaders Richthofen" },
